@@ -9,6 +9,6 @@ public class CourseAdministrator : BaseEmployee
 
     public override decimal CalculateSalary()
     {
-        return BaseSalary * 1.5m;
+        return BaseSalary * 1.2m;
     }
 }
